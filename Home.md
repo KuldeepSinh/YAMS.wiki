@@ -14,7 +14,7 @@ $ ./rebar3 local install
 ===> Add to $PATH for use: export PATH=$HOME/.cache/rebar3/bin:$PATH
 ```
 
-Once, installed as mentioned in the blog, path to the *rebar3* binary is required to be exported in the $PATH variable. This would be tricky on Fish Shell. It can be set as mentioned [here] (https://fishshell.com/docs/current/tutorial.html#tut_path). Following is the way, I have configured on my machine.
+Once, installed as mentioned in the blog, path to the *rebar3* binary is required to be exported in the $PATH variable. This would be tricky on [Fish Shell] (https://fishshell.com/docs/current/tutorial.html). It can be set as mentioned [here] (https://fishshell.com/docs/current/tutorial.html#tut_path). Following is the way, I have configured on my machine.
 
 ```bash
 $ set PATH $PATH $HOME/.cache/rebar3/bin
