@@ -20,24 +20,25 @@ Once, installed as mentioned in the blog, path to the *rebar3* binary is require
 $ set PATH $PATH $HOME/.cache/rebar3/bin
 ```
 
-### Dialyzer
-### Typer - 
-### EUnit - Erlang Unit Testing
-### Proper/Quick Check - for property based testing
-### Tidier - for code refactoring (code compaction)
-### Wrangler - for code refactoring
-### Erlang Doc - for documentation
-### EDTS - Erlang Development Tool Suite on emacs)
-### Elvis - Erlang Style Reviewer
-### Percept2 - Erlang Profiler
-### Tsung/MZBench - load testing tool
+### To be added in the Dev Env
+1. Dialyzer
+2. Typer - 
+3. EUnit - Erlang Unit Testing
+4. Proper/Quick Check - for property based testing
+5. Tidier - for code refactoring (code compaction)
+6. Wrangler - for code refactoring
+7. Erlang Doc - for documentation
+8. EDTS - Erlang Development Tool Suite on emacs)
+9. Elvis - Erlang Style Reviewer
+10. Percept2 - Erlang Profiler
+11. Tsung/MZBench - load testing tool
 
 ## Frameworks/Libraries, I intend to use
-### Ranch - Acceptor pool
-### Cowboy/WebMachine - HTTP/REST interface
-### Riak Core - framework for developing distributed applications
-### Riak Pipe - framework for Erlang process composition in parallel (kind of UNIX pipes) (built on top of Riak Core)
-### Riak PG/GProc/Syn - Erlang process registry
-### Plumtree - Epidemic Broadcast Trees
-### Fuse/Circuit Breaker - circuit breaker
-### Fuse LB - simple load balancer 
+1. Ranch - Acceptor pool
+2. Cowboy/WebMachine - HTTP/REST interface
+3. Riak Core - framework for developing distributed applications
+4. Riak Pipe - framework for Erlang process composition in parallel (kind of UNIX pipes) (built on top of Riak Core)
+5. Riak PG/GProc/Syn - Erlang process registry
+6. Plumtree - Epidemic Broadcast Trees
+7. Fuse/Circuit Breaker - circuit breaker
+8. Fuse LB - simple load balancer 
