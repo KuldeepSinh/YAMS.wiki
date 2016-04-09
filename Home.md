@@ -42,3 +42,5 @@ $ set PATH $PATH $HOME/.cache/rebar3/bin
 6. Plumtree - Epidemic Broadcast Trees
 7. Fuse/Circuit Breaker - circuit breaker
 8. Fuse LB - simple load balancer 
+9. JSX - Erlang JSON
+10. Lager - for logging
