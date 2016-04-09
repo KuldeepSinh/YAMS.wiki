@@ -19,3 +19,25 @@ Once, installed as mentioned in the blog, path to the *rebar3* binary is require
 ```bash
 $ set PATH $PATH $HOME/.cache/rebar3/bin
 ```
+
+### Dialyzer
+### Typer - 
+### EUnit - Erlang Unit Testing
+### Proper/Quick Check - for property based testing
+### Tidier - for code refactoring (code compaction)
+### Wrangler - for code refactoring
+### Erlang Doc - for documentation
+### EDTS - Erlang Development Tool Suite on emacs)
+### Elvis - Erlang Style Reviewer
+### Percept2 - Erlang Profiler
+### Tsung/MZBench - load testing tool
+
+## Frameworks/Libraries, I intend to use
+### Ranch - Acceptor pool
+### Cowboy/WebMachine - HTTP/REST interface
+### Riak Core - framework for developing distributed applications
+### Riak Pipe - framework for Erlang process composition in parallel (kind of UNIX pipes) (built on top of Riak Core)
+### Riak PG/GProc/Syn - Erlang process registry
+### Plumtree - Epidemic Broadcast Trees
+### Fuse/Circuit Breaker - circuit breaker
+### Fuse LB - simple load balancer 
