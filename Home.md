@@ -1,6 +1,6 @@
 # Welcome to the YAMS wiki!
-
-## Rebar3
+## How I've set my dev environment!
+### Rebar3
 
 Earlware has a series of blogs explaining rebar3, [here] (http://blog.erlware.org/rebar3-features-part-1-local-install-and-upgrade/) is its first part. It shows how to install rebar3. 
 
