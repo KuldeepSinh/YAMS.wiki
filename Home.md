@@ -4,12 +4,12 @@
 I like the [fish shell] (https://fishshell.com/). I have installed and made it my default shell as follows.
 ```bash
 # add repository and update
-sudo apt-add-repository ppa:fish-shell/release-2
-sudo apt-get update
+$ sudo apt-add-repository ppa:fish-shell/release-2
+$ sudo apt-get update
 # install fish
-sudo apt-get install fish
+$ sudo apt-get install fish
 # make fish as your default shell
-chsh -s /usr/bin/fish
+$ chsh -s /usr/bin/fish
 # Note: Logout and re-login in order to get the effect of changed default shell.
 ```
 ### Rebar3
