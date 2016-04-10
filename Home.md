@@ -12,8 +12,8 @@ $ sudo apt-get install fish
 $ chsh -s /usr/bin/fish
 # Note: Logout and re-login in order to get the effect of changed default shell.
 ```
-### Rebar3
-[Earlware] (http://blog.erlware.org) has a series of blogs explaining rebar3, [here] (http://blog.erlware.org/rebar3-features-part-1-local-install-and-upgrade/) is its first part. It shows how to install rebar3. 
+### [Rebar3] (http://www.rebar3.org)
+[Documentation] (http://www.rebar3.org/docs/getting-started) on rebar3, shows how to install rebar3. 
 
 ```bash
 $ git clone https://github.com/rebar/rebar3.git
