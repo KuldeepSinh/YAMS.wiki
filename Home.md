@@ -1,7 +1,7 @@
 # Welcome to the YAMS wiki!
 ## How I've set my dev environment!
-### Fish2
-I like the [fish shell] (https://fishshell.com/). I have installed and made it my default shell as follows.
+### [Fish] (https://fishshell.com/)
+I like the fish shell. I have installed and made it my default shell as follows.
 ```bash
 # add repository and update
 $ sudo apt-add-repository ppa:fish-shell/release-2
@@ -25,7 +25,7 @@ $ ./rebar3 local install
 ===> Add to $PATH for use: export PATH=$HOME/.cache/rebar3/bin:$PATH
 ```
 
-Once, installed as mentioned in the blog, path to the *rebar3* binary is required to be exported in the $PATH variable. This would be tricky on [Fish Shell] (https://fishshell.com/docs/current/tutorial.html). It can be set as mentioned [here] (https://fishshell.com/docs/current/tutorial.html#tut_path). Following is the way, I have configured on my machine.
+Once, installed as mentioned in the blog, path to the *rebar3* binary is required to be exported in the $PATH variable. This would be tricky on [Fish Shell] (https://fishshell.com/docs/current/tutorial.html). It can be set as mentioned [here] (https://fishshell.com/docs/current/tutorial.html#tut_path). Following the tutorial, I have configured on my machine.
 
 ```bash
 $ set PATH $PATH $HOME/.cache/rebar3/bin
