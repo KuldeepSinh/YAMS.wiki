@@ -10,11 +10,9 @@ sudo apt-get update
 sudo apt-get install fish
 # make fish as your default shell
 chsh -s /usr/bin/fish
+# Note: Logout and re-login in order to get the effect of changed default shell.
 ```
-**Note** Logout and re-login in order to get the effect of changed default shell.
-
 ### Rebar3
-
 [Earlware] (http://blog.erlware.org) has a series of blogs explaining rebar3, [here] (http://blog.erlware.org/rebar3-features-part-1-local-install-and-upgrade/) is its first part. It shows how to install rebar3. 
 
 ```bash
