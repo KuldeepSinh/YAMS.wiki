@@ -3,6 +3,7 @@
 ### [Fish] (https://fishshell.com/)
 I like the fish shell. I have installed and made it my default shell as follows.
 ```bash
+# Shell
 # add repository and update
 $ sudo apt-add-repository ppa:fish-shell/release-2
 $ sudo apt-get update
@@ -16,6 +17,7 @@ $ chsh -s /usr/bin/fish
 [Documentation] (http://www.rebar3.org/docs/getting-started) on rebar3, shows how to install rebar3. 
 
 ```bash
+# Shell
 $ git clone https://github.com/rebar/rebar3.git
 $ cd rebar3
 $ ./bootstrap
@@ -28,6 +30,7 @@ $ ./rebar3 local install
 Once, installed as mentioned in the blog, path to the *rebar3* binary is required to be exported in the $PATH variable. This would be tricky on [Fish Shell] (https://fishshell.com/docs/current/tutorial.html). It can be set as mentioned [here] (https://fishshell.com/docs/current/tutorial.html#tut_path). Following the tutorial, I have configured on my machine.
 
 ```bash
+# Shell
 $ set PATH $PATH $HOME/.cache/rebar3/bin
 ```
 
