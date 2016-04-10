@@ -36,7 +36,7 @@ $ set PATH $PATH $HOME/.cache/rebar3/bin
 
 ### To be added in the Dev Env
 1. Dialyzer
-2. Typer - 
+2. Typer
 3. EUnit - Erlang Unit Testing
 4. Proper/Quick Check - for property based testing
 5. Tidier - for code refactoring (code compaction)
@@ -46,6 +46,7 @@ $ set PATH $PATH $HOME/.cache/rebar3/bin
 9. Elvis - Erlang Style Reviewer
 10. Percept2 - Erlang Profiler
 11. Tsung/MZBench - load testing tool
+12. Cover
 
 ## Frameworks/Libraries, I intend to use
 1. Ranch - Acceptor pool
