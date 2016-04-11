@@ -45,6 +45,23 @@ $ cd yams_mqtt_lib
 # Create/Initialize git repository
 $ git init
 ```
+#### Pushing new repository to **github**
+
+First, go to your **github** account and create a new repository. I have named it **yams_mqtt_lib**. Once created, follow steps mentioned below. change to the main directory of the **git** repository on your local machine, and 
+```bash
+# Shell
+# Change directory to where your git repository is located.
+$ cd yams_mqtt_lib 
+# add untracked changes
+$ git add .
+# commit changes
+$ git commit -m  "Created yams_mqtt_lib as a core library to implement MQTT 3.1.1 specification."
+# add new remote named _origin_ located at the specified _URL_ 
+$ git remote add origin https://github.com/KuldeepSinh/yams_mqtt_lib.git
+# push your changes to remote (origin) from your local branch (master)
+$ git push -u origin master
+```
+
 ### To be added in the Dev Env...
 1. Dialyzer
 2. Typer
