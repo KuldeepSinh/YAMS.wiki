@@ -27,14 +27,25 @@ $ ./rebar3 local install
 ===> Add to $PATH for use: export PATH=$HOME/.cache/rebar3/bin:$PATH
 ```
 
-Once, installed as mentioned in the blog, path to the *rebar3* binary is required to be exported in the $PATH variable. This would be tricky on [Fish Shell] (https://fishshell.com/docs/current/tutorial.html). It can be set as mentioned [here] (https://fishshell.com/docs/current/tutorial.html#tut_path). Following the tutorial, I have configured on my machine.
+Once, installed as mentioned in the blog, path to the *rebar3* binary is required to be exported in the $PATH variable. This would be tricky on [Fish Shell] (https://fishshell.com/docs/current/tutorial.html). It can be set as mentioned [here] (https://fishshell.com/docs/current/tutorial.html#tut_path). Following the tutorial, I have configured it on my machine, with following commands.
 
 ```bash
 # Shell
 $ set PATH $PATH $HOME/.cache/rebar3/bin
 ```
 
-### To be added in the Dev Env
+#### Creating a new Erlang application library with **rebar3**, and pus
+
+```bash
+# Shell
+# Create new application library
+$ rebar3 new lib yams_mqtt_lib
+# Change to the project directory
+$ cd yams_mqtt_lib
+# Create/Initialize git repository
+$ git init
+```
+### To be added in the Dev Env...
 1. Dialyzer
 2. Typer
 3. EUnit - Erlang Unit Testing
