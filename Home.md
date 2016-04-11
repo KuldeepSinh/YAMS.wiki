@@ -34,7 +34,7 @@ Once, installed as mentioned in the blog, path to the *rebar3* binary is require
 $ set PATH $PATH $HOME/.cache/rebar3/bin
 ```
 
-#### Creating a new Erlang application library with **rebar3**, and pus
+#### Creating a new application library with **rebar3**, and push it on **github**
 
 ```bash
 # Shell
